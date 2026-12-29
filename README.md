@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Rafaela Frederico
 
-<!--
-**RafaelaValadao/RafaelaValadao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior QA Automation Engineer / SDET with 5+ years of experience in test automation
+for fintech, enterprise banking and payments (web, mobile, API and ATM systems).
 
-Here are some ideas to get you started:
+## What I do
+- E2E and API test automation with Playwright, Cypress and TypeScript
+- Salesforce CRM testing in distributed, English-speaking teams
+- AI-driven testing: building and training AI agents, prompt engineering,
+  synthetic test data and flaky test analysis
+- CI/CD quality gates (Azure DevOps, Jenkins, GitHub Actions)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Highlights
+- Maintained 200+ automated tests per suite (web and API) as sole QA at Topaz/Stefanini
+- Cut a test queue from ~1 hour to 4-6 minutes migrating Katalon Studio to Playwright at TCS
+- Create ~5 new test cases per sprint and migrate ~30 legacy cases per week
+
+## Stack
+Playwright | Cypress | Selenium | Appium | Katalon Studio | TypeScript | JavaScript |
+Python | Postman/Newman | SQL | Docker | Kibana | n8n
+
+LinkedIn: https://www.linkedin.com/in/rafaelafrederico/
